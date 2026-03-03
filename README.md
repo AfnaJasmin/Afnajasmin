@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Afna Jasmin 👋
 
-<!--
-**AfnaJasmin/Afnajasmin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Computer Science Graduate  
+📊 Aspiring Data Analyst  
+📍 Kerala, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+I am a passionate Data Analyst with strong skills in data visualization, data cleaning, and business insights.  
+I enjoy transforming raw data into meaningful insights using analytical tools and dashboards.
+
+---
+
+## 🛠️ Technical Skills
+- **Programming:** Python  
+- **Database:** SQL (MySQL, PostgreSQL)  
+- **Visualization:** Power BI, Tableau  
+- **Tools:** Excel, Jupyter Notebook  
+
+---
+
+## 📊 Projects
+🔹 Sales Performance Dashboard (Power BI)  
+🔹 Flight Delay Analysis (Tableau)  
+
+
+---
+
+## 📫 Connect With Me
+- 📧 Email: afnajasmin81@gmail.com  
+- 🔗 LinkedIn: (www.linkedin.com/in/afna-jasmin-a-t)
+
+---
+
+⭐ Open to Data Analyst Opportunities
